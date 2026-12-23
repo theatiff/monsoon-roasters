@@ -1,0 +1,15 @@
+[
+  {"name": "Espresso", "category": "Hot", "price": 140, "note": "Dense, syrupy double shot", "layers": [30, 0, 6]},
+  {"name": "Cappuccino", "category": "Hot", "price": 210, "note": "Equal parts coffee, milk and foam", "layers": [30, 30, 30]},
+  {"name": "Caffè latte", "category": "Hot", "price": 230, "note": "Silky and mellow", "layers": [22, 58, 12]},
+  {"name": "South Indian filter coffee", "category": "Hot", "price": 160, "note": "Chicory decoction with frothed milk", "layers": [35, 40, 18]},
+  {"name": "Cold brew", "category": "Cold", "price": 240, "note": "Steeped for 18 hours", "layers": [85, 0, 0]},
+  {"name": "Iced mocha", "category": "Cold", "price": 260, "note": "Chocolate, espresso, cold milk", "layers": [35, 45, 10]},
+  {"name": "Americano", "category": "Hot", "price": 180, "note": "Espresso lengthened with hot water", "layers": [25, 0, 0]},
+  {"name": "Mocha", "category": "Hot", "price": 250, "note": "Espresso, chocolate and steamed milk", "layers": [35, 45, 10]},
+  {"name": "Iced latte", "category": "Cold", "price": 240, "note": "Espresso over cold milk and ice", "layers": [25, 60, 0]},
+  {"name": "Banana bread", "category": "Bakes", "price": 170, "note": "Moist slice with walnuts"},
+  {"name": "Chocolate brownie", "category": "Bakes", "price": 200, "note": "Dense and fudgy"},
+  {"name": "Butter croissant", "category": "Bakes", "price": 180, "note": "Baked each morning"},
+  {"name": "Cinnamon bun", "category": "Bakes", "price": 190, "note": "Warm, sticky, generous"}
+]
